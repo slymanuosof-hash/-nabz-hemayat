@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+nabz_hemayat_server.py
 # Nabz Hemayat - TSETMC support/resistance scanner
 import json, urllib.request, urllib.parse, concurrent.futures, time
 from http.server import BaseHTTPRequestHandler, HTTPServer
